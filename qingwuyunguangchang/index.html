@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>轻舞玉女广场舞会员_广场舞会员权益_轻舞玉女舞蹈社群</title>
+<meta name="description" content="轻舞玉女广场舞会员品牌官网，提供会员权益、舞蹈课程、社群活动与服务介绍，助力舞者舞出轻盈与自信。">
+<meta name="keywords" content="轻舞玉女广场舞会员,广场舞会员权益,轻舞玉女舞蹈社群">
+<meta name="author" content="轻舞玉女广场舞会员">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.qingwuyunv.example.com/">
+<meta property="og:title" content="轻舞玉女广场舞会员_广场舞会员权益_轻舞玉女舞蹈社群">
+<meta property="og:description" content="轻舞玉女广场舞会员，专注舞者课程、社群活动与会员服务，陪伴每一位广场舞爱好者轻盈起舞。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#c2477f;
+  --brand-deep:#8e2a5b;
+  --brand-soft:#f3d9e6;
+  --accent:#3f9d8f;
+  --accent-soft:#d8efe9;
+  --ink:#2a2430;
+  --ink-soft:#5c5468;
+  --line:#e7dfea;
+  --bg:#fdf8fb;
+  --card:#ffffff;
+  --gold:#d8a24a;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(142,42,91,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,1.9vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* 顶部信息条 */
+.topbar{background:var(--brand-deep);color:#fbe9f2;font-size:.82rem;padding:.45rem 0;letter-spacing:.02em}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar span{opacity:.92}
+
+/* 导航 */
+header.site{position:sticky;top:0;z-index:50;background:rgba(253,248,251,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1.05rem,2.4vw,1.3rem);color:var(--brand-deep);letter-spacing:.01em}
+.logo .dot{width:.85rem;height:.85rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--gold));box-shadow:0 0 0 4px var(--brand-soft)}
+.nav-links{display:flex;gap:1.4rem;align-items:center}
+.nav-links a{font-size:.95rem;color:var(--ink-soft);font-weight:600;padding:.3rem 0;position:relative}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--brand);transition:width .28s ease}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-cta{background:var(--brand);color:#fff;border:none;border-radius:999px;padding:.5rem 1.2rem;font-size:.9rem;font-weight:700;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease;font-family:inherit}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(194,71,127,.32)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;cursor:pointer;color:var(--ink)}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;transition:.25s}
+
+/* Hero */
+.hero{padding:clamp(2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);background:linear-gradient(160deg,#fbeef5 0%,#fdf8fb 55%,#eef8f5 100%);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand-deep);font-size:.8rem;font-weight:700;letter-spacing:.08em;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(1.7rem,4.6vw,2.85rem);line-height:1.3;color:var(--brand-deep);letter-spacing:.01em}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--accent-soft) 62%);padding:0 .1em}
+.hero p.lead{margin:1.1rem 0 1.6rem;color:var(--ink-soft);font-size:clamp(.95rem,2vw,1.06rem);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center}
+.btn-primary{background:var(--brand);color:#fff;border-radius:999px;padding:.75rem 1.7rem;font-weight:700;border:none;cursor:pointer;font-family:inherit;font-size:.98rem;transition:transform .2s,box-shadow .2s}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(194,71,127,.34);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1.5px solid var(--brand-soft);border-radius:999px;padding:.7rem 1.5rem;font-weight:700;font-size:.95rem;cursor:pointer;font-family:inherit;transition:border-color .2s,color .2s}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:16px;padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;font-size:.82rem;font-weight:700;color:var(--brand-deep)}
+.hero-badge i{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,6vw,4rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .kicker{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.14em;display:block;margin-bottom:.5rem}
+h2{font-size:clamp(1.35rem,3.4vw,2rem);color:var(--brand-deep);line-height:1.35}
+.sec-head p{margin-top:.7rem;color:var(--ink-soft);font-size:.95rem}
+h3{font-size:clamp(1.05rem,2.4vw,1.2rem);color:var(--ink);margin-bottom:.5rem}
+
+/* 权益卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.3rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.card .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.25rem;background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.9rem}
+.card p{font-size:.9rem;color:var(--ink-soft)}
+.card .tagline{margin-top:.9rem;font-size:.78rem;font-weight:700;color:var(--accent)}
+
+/* 课程 */
+.course-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.course{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);display:grid;grid-template-columns:150px 1fr;transition:box-shadow .25s,transform .25s}
+.course:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.course img{width:100%;height:100%;object-fit:cover;min-height:150px}
+.course .body{padding:1rem 1.1rem}
+.course h3{font-size:1.02rem}
+.course p{font-size:.86rem;color:var(--ink-soft)}
+.meta{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.7rem}
+.chip{font-size:.72rem;font-weight:700;background:var(--accent-soft);color:#22675d;border-radius:999px;padding:.18rem .6rem}
+.chip.pink{background:var(--brand-soft);color:var(--brand-deep)}
+.chip.gold{background:#fbeed6;color:#8a5d12}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.filter-btn{border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.4rem 1rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:inherit;transition:.2s}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-row input{flex:1 1 220px;padding:.6rem 1rem;border-radius:999px;border:1.5px solid var(--line);font-size:.9rem;font-family:inherit;background:#fff;color:var(--ink)}
+.search-row input:focus{outline:2px solid var(--brand-soft);border-color:var(--brand)}
+.empty{display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.9rem}
+
+/* 活动时间线 */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--brand-soft),var(--accent-soft))}
+.tl-item{position:relative;margin-bottom:1.5rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem}
+.tl-item::before{content:"";position:absolute;left:-1.42rem;top:1.25rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.tl-item time{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.04em}
+.tl-item p{font-size:.88rem;color:var(--ink-soft);margin-top:.2rem}
+
+/* 会员等级 */
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;align-items:stretch}
+.tier{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.3rem;display:flex;flex-direction:column;transition:.25s}
+.tier:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.tier.featured{border:2px solid var(--brand);background:linear-gradient(180deg,#fff 60%,#fdf1f7)}
+.tier h3{color:var(--brand-deep)}
+.tier .price{font-size:1.7rem;font-weight:800;color:var(--brand-deep);margin:.5rem 0 .2rem}
+.tier .price small{font-size:.8rem;font-weight:600;color:var(--ink-soft)}
+.tier ul{margin:1rem 0 1.4rem;display:grid;gap:.5rem}
+.tier li{font-size:.86rem;color:var(--ink-soft);padding-left:1.2rem;position:relative}
+.tier li::before{content:"◆";position:absolute;left:0;color:var(--accent);font-size:.7rem;top:.25rem}
+.tier .btn-primary,.tier .btn-ghost{margin-top:auto;text-align:center}
+.ribbon{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.08em;background:var(--gold);color:#fff;border-radius:999px;padding:.15rem .6rem;margin-bottom:.6rem}
+
+/* 文章/资讯 */
+.news{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;transition:.25s}
+.article:hover{box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.article h3{font-size:1rem}
+.article p{font-size:.87rem;color:var(--ink-soft);margin:.4rem 0 .8rem}
+.article-foot{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:var(--ink-soft);gap:.6rem;flex-wrap:wrap}
+.actions{display:flex;gap:.6rem}
+.icon-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;font-size:.78rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:.2s;display:inline-flex;align-items:center;gap:.3rem}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#1d5f56;font-weight:700}
+
+/* FAQ */
+.faq{max-width:52rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.97rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{color:var(--brand);font-weight:800;transition:transform .25s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.9rem}
+.faq-a div{padding:0 1.2rem 1rem}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,var(--brand-deep),var(--brand));color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center}
+.cta h2{color:#fff}
+.cta p{color:#fbe4ef;font-size:.92rem;margin-top:.6rem}
+.cta .btn-primary{background:#fff;color:var(--brand-deep)}
+.cta .btn-primary:hover{box-shadow:0 10px 24px rgba(0,0,0,.2)}
+
+/* 页脚 */
+footer.site{background:#2a1b24;color:#d9c7d2;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer li,footer p{font-size:.84rem;color:#c6b2bf;margin-bottom:.45rem}
+footer a{color:#e9d3de}
+footer a:hover{color:#fff}
+.copy{margin-top:2rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);font-size:.78rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 回到顶部 & toast */
+#toTop{position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(194,71,127,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#2a1b24;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.85rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 8px 20px rgba(0,0,0,.25);max-width:90vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(42,27,36,.55);display:none;place-items:center;z-index:90;padding:1rem}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:20px;max-width:440px;width:100%;padding:1.6rem 1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.28);position:relative}
+.modal h3{color:var(--brand-deep);font-size:1.15rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin:.6rem 0 1rem}
+.modal .close{position:absolute;right:.8rem;top:.5rem;background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--ink-soft);line-height:1}
+.modal form{display:grid;gap:.7rem}
+.modal input,.modal textarea{width:100%;padding:.6rem .8rem;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;font-size:.9rem;color:var(--ink)}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--brand-soft);border-color:var(--brand)}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .tiers{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .course-grid{grid-template-columns:1fr}
+}
+@media (max-width:820px){
+  .nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#fff;padding:1rem 1.4rem;gap:.9rem;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(142,42,91,.12);display:none;align-items:flex-start}
+  .nav-links.open{display:flex}
+  .burger{display:block}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure img{aspect-ratio:16/10}
+  .cta{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .grid-3{grid-template-columns:1fr}
+  .course{grid-template-columns:1fr}
+  .course img{max-height:180px}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>轻舞玉女广场舞会员 · 舞出轻盈与自信</span>
+    <span>会员服务时间 09:00—21:00 · 全年无休</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="轻舞玉女广场舞会员首页"><span class="dot" aria-hidden="true"></span>轻舞玉女广场舞会员</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#benefits">会员权益</a></li>
+        <li><a href="#courses">舞蹈课程</a></li>
+        <li><a href="#activities">社群活动</a></li>
+        <li><a href="#tiers">会员等级</a></li>
+        <li><a href="#news">舞友资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div style="display:flex;gap:.6rem;align-items:center">
+      <button class="nav-cta" id="joinBtn" type="button">加入会员</button>
+      <button class="burger" id="burger" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">广场舞爱好者的共同家园</span>
+        <h1>轻舞玉女广场舞会员，<em>让每一次起舞都有归属</em></h1>
+        <p class="lead">轻舞玉女广场舞会员为热爱广场舞的舞友提供系统课程、排练场地与社群活动。从基础步伐到成团展演，会员在这里找到节奏、找到同伴，也找到更舒展的自己。</p>
+        <div class="hero-actions">
+          <button class="btn-primary" type="button" data-open-modal="join">立即了解会员权益</button>
+          <a class="btn-ghost" href="#courses">查看近期课程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>8600+</b><span>在册会员舞友</span></div>
+          <div><b>120+</b><span>年度社群活动</span></div>
+          <div><b>36</b><span>常设舞蹈课程</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=900&q=80" alt="轻舞玉女广场舞会员在广场上排练队形，动作整齐舒展" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge"><i aria-hidden="true"></i>每周固定排练 · 新会员可预约体验</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="benefits">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">会员权益</span>
+        <h2>成为轻舞玉女广场舞会员，你能获得什么</h2>
+        <p>会员权益围绕课程、场地、社群与展演四条主线展开，兼顾零基础舞友与有舞台经验的骨干成员，让每一份热爱都被认真对待。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">♫</div>
+          <h3>分级舞蹈课程</h3>
+          <p>按零基础、进阶、展演三档分级排课，会员可不限次参加常规课，并优先预约小班提高课，循序渐进掌握节奏与队形。</p>
+          <div class="tagline">每周 12 节常规课</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>固定排练场地</h3>
+          <p>会员可使用合作排练厅与广场固定区域，雨天可转入室内，场地预约在会员小程序内实时查看，减少等待与奔波。</p>
+          <div class="tagline">室内外场地双保障</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✿</div>
+          <h3>社群与搭子匹配</h3>
+          <p>按居住片区与舞蹈基础分组，会员可加入片区舞队，参与周末合练，结识志同道合的舞友，组队参加社区展演。</p>
+          <div class="tagline">片区舞队互助</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>展演与舞台机会</h3>
+          <p>每年组织会员专场展演与社区公益演出，骨干会员可参与编排与领舞，优秀节目有机会登上城市群众文化舞台。</p>
+          <div class="tagline">年度专场展演</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✚</div>
+          <h3>健康舞动指导</h3>
+          <p>会员课程包含热身与拉伸指导，定期邀请运动康复老师讲解膝关节保护与体态调整，让跳舞更安全、更持久。</p>
+          <div class="tagline">运动防护小课堂</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">☺</div>
+          <h3>会员专属回馈</h3>
+          <p>会员可参与季度生日会、舞服团购与舞蹈用品试用活动，积分可兑换课程加练与活动名额，回馈长期陪伴的舞友。</p>
+          <div class="tagline">积分兑换加练</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">舞蹈课程</span>
+        <h2>轻舞玉女广场舞会员课程安排</h2>
+        <p>课程以会员实际基础与时间安排为出发点，支持按难度和主题筛选，也可直接搜索课程名称，快速找到适合自己的那一节。</p>
+      </div>
+      <div class="search-row">
+        <input type="search" id="courseSearch" placeholder="搜索课程名称，如「扇舞」「形体」" aria-label="搜索会员课程">
+      </div>
+      <div class="filters" id="courseFilters" role="group" aria-label="课程难度筛选">
+        <button class="filter-btn active" type="button" data-filter="all">全部课程</button>
+        <button class="filter-btn" type="button" data-filter="入门">零基础入门</button>
+        <button class="filter-btn" type="button" data-filter="进阶">进阶提高</button>
+        <button class="filter-btn" type="button" data-filter="展演">展演编排</button>
+        <button class="filter-btn" type="button" data-filter="形体">形体与舒展</button>
+      </div>
+      <div class="course-grid" id="courseGrid">
+        <article class="course" data-level="入门" data-name="基础步伐与节奏入门">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=400&q=80" alt="会员在基础步伐课上跟随节拍练习广场舞入门动作" loading="lazy" width="400" height="300">
+          <div class="body">
+            <h3>基础步伐与节奏入门</h3>
+            <p>从站姿、手位与基本步法开始，配合熟悉旋律建立节奏感，适合第一次接触广场舞的会员。</p>
+            <div class="meta"><span class="chip pink">零基础入门</span><span class="chip">每周二、四 19:00</span></div>
+          </div>
+        </article>
+        <article class="course" data-level="进阶" data-name="扇舞组合进阶">
+          <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=400&q=80" alt="广场舞会员手持彩扇练习扇舞组合进阶动作" loading="lazy" width="400" height="300">
+          <div class="body">
+            <h3>扇舞组合进阶</h3>
+            <p>围绕开扇、转扇与走位展开组合训练，强化手臂控制与线路记忆，是会员展示课的热门选择。</p>
+            <div class="meta"><span class="chip">进阶提高</span><span class="chip">每周三 19:30</span></div>
+          </div>
+        </article>
+        <article class="course" data-level="展演" data-name="舞台队形与展演编排">
+          <img src="https://images.unsplash.com/photo-1540324155974-7523202daa3f?auto=format&fit=crop&w=400&q=80" alt="轻舞玉女广场舞会员在排练厅进行舞台队形与展演编排" loading="lazy" width="400" height="300">
+          <div class="body">
+            <h3>舞台队形与展演编排</h3>
+            <p>面向有展演意愿的会员，学习队形变化、舞台调度与情绪表达，为年度专场演出做准备。</p>
+            <div class="meta"><span class="chip gold">展演编排</span><span class="chip">每周六 15:00</span></div>
+          </div>
+        </article>
+        <article class="course" data-level="形体" data-name="形体舒展与体态调整">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=400&q=80" alt="会员在形体舒展课上练习开肩与体态调整动作" loading="lazy" width="400" height="300">
+          <div class="body">
+            <h3>形体舒展与体态调整</h3>
+            <p>结合拉伸与核心训练，帮助长期跳舞的会员放松肩颈与腰背，改善站姿，让动作更舒展。</p>
+            <div class="meta"><span class="chip">形体与舒展</span><span class="chip">每周日 10:00</span></div>
+          </div>
+        </article>
+        <article class="course" data-level="进阶" data-name="民族舞元素融合">
+          <img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=400&q=80" alt="会员在民族舞元素融合课上学习广场舞与民族舞结合动作" loading="lazy" width="400" height="300">
+          <div class="body">
+            <h3>民族舞元素融合</h3>
+            <p>将民族舞的手眼身法融入广场舞，丰富表达层次，适合希望提升气质与动作质感的会员。</p>
+            <div class="meta"><span class="chip">进阶提高</span><span class="chip">每周五 19:00</span></div>
+          </div>
+        </article>
+        <article class="course" data-level="入门" data-name="会员合练与迎新场">
+          <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=400&q=80" alt="新加入的广场舞会员参加合练与迎新场活动" loading="lazy" width="400" height="300">
+          <div class="body">
+            <h3>会员合练与迎新场</h3>
+            <p>每月一次全体合练，新会员可在轻松氛围中熟悉队形与节奏，快速融入轻舞玉女大家庭。</p>
+            <div class="meta"><span class="chip pink">零基础入门</span><span class="chip">每月首个周日</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="courseEmpty">没有找到匹配的课程，试试其他关键词或切换筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="activities">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">社群活动</span>
+        <h2>会员共同的舞动日历</h2>
+        <p>从日常合练到公益演出，轻舞玉女广场舞会员的活动安排既规律又有仪式感，让热爱有迹可循。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-06">12 月 6 日 · 周末合练</time>
+          <h3>冬季队形巩固场</h3>
+          <p>围绕年度展演曲目进行队形巩固，分片区组队合练，新会员可自愿旁听，感受完整排练流程。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-13">12 月 13 日 · 公益展演</time>
+          <h3>社区暖冬公益演出</h3>
+          <p>会员志愿舞队走进社区文化广场，带来扇舞与形体组合节目，用舞步陪伴邻里度过温暖冬夜。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-20">12 月 20 日 · 会员生日会</time>
+          <h3>季度生日会与舞友茶话</h3>
+          <p>为第四季度生日的会员送上祝福，现场设置即兴斗舞与合影环节，鼓励舞友带上新朋友一起参与。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-27">12 月 27 日 · 年度专场</time>
+          <h3>轻舞玉女年度会员展演</h3>
+          <p>年度专场展演集中呈现会员一年所学，涵盖入门班、进阶班与展演班节目，舞台向每位会员敞开。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tiers" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">会员等级</span>
+        <h2>选择适合你的会员身份</h2>
+        <p>轻舞玉女广场舞会员分为三个等级，覆盖偶尔参与与深度投入的不同需求。会员等级按年度选择，可在续费时变更。</p>
+      </div>
+      <div class="tiers">
+        <div class="tier">
+          <h3>体验会员</h3>
+          <div class="price">¥199<small> / 年</small></div>
+          <ul>
+            <li>常规课程每月 4 次</li>
+            <li>片区舞队交流权限</li>
+            <li>活动资讯优先通知</li>
+            <li>会员生日会参与资格</li>
+          </ul>
+          <button class="btn-ghost" type="button" data-open-modal="join">了解体验会员</button>
+        </div>
+        <div class="tier featured">
+          <span class="ribbon">舞友常选</span>
+          <h3>标准会员</h3>
+          <div class="price">¥499<small> / 年</small></div>
+          <ul>
+            <li>常规课程不限次参与</li>
+            <li>排练场地预约权益</li>
+            <li>小班提高课优先预约</li>
+            <li>年度展演报名资格</li>
+            <li>舞服团购与积分兑换</li>
+          </ul>
+          <button class="btn-primary" type="button" data-open-modal="join">加入标准会员</button>
+        </div>
+        <div class="tier">
+          <h3>骨干会员</h3>
+          <div class="price">¥899<small> / 年</small></div>
+          <ul>
+            <li>含标准会员全部权益</li>
+            <li>编排工作坊与领舞培训</li>
+            <li>公益演出优先推荐</li>
+            <li>专属舞蹈影像记录</li>
+            <li>一对一课程规划建议</li>
+          </ul>
+          <button class="btn-ghost" type="button" data-open-modal="join">了解骨干会员</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">舞友资讯</span>
+        <h2>轻舞玉女广场舞会员舞友资讯</h2>
+        <p>课程随笔、舞队故事与活动记录，记录会员在广场与排练厅里的真实成长。阅读时可点赞收藏，方便日后回看。</p>
+      </div>
+      <div class="news">
+        <article class="article">
+          <h3>从跟不上拍子到领舞，会员李姐的三百天</h3>
+          <p>加入轻舞玉女广场舞会员后，李姐从零基础班起步，坚持每周三次合练。如今她已是片区舞队的领舞之一，也把邻居带进了会员社群。</p>
+          <div class="article-foot">
+            <span>12 月 1 日 · 舞友故事</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" data-count="128" aria-pressed="false">♡ <span class="num">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article">
+          <h3>扇舞进阶课观察：会员如何记住成套动作</h3>
+          <p>进阶班把组合拆成小段，配合口令与镜像练习。会员在课后用手机录制慢动作复习，队形记忆明显更稳，展演节目完成度也随之提升。</p>
+          <div class="article-foot">
+            <span>11 月 28 日 · 课程随笔</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" data-count="96" aria-pressed="false">♡ <span class="num">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article">
+          <h3>冬季跳舞的关节保护提示，会员请收好</h3>
+          <p>气温下降时热身时间应适当延长，膝关节与踝关节的激活练习不可省略。会员课程已增加热身环节，建议提前十分钟到场做准备。</p>
+          <div class="article-foot">
+            <span>11 月 24 日 · 健康舞动</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" data-count="142" aria-pressed="false">♡ <span class="num">142</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article">
+          <h3>年度展演节目单初步确定，会员可报名候补</h3>
+          <p>本年度专场展演共设八个节目，涵盖入门班群舞与进阶班特色组合。部分节目仍有候补名额，标准会员与骨干会员可在会员中心提交意向。</p>
+          <div class="article-foot">
+            <span>11 月 20 日 · 活动通知</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" data-count="75" aria-pressed="false">♡ <span class="num">75</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div style="margin-top:1.4rem;display:flex;gap:.7rem;flex-wrap:wrap">
+        <button class="btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        <button class="btn-ghost" type="button" id="shareBtn">分享给舞友</button>
+        <button class="btn-ghost" type="button" id="reportBtn">内容反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于轻舞玉女广场舞会员，你可能想问</h2>
+        <p>点击问题可展开查看说明，若仍有疑问，可在页面下方通过会员入口留言，我们会尽快回复。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有舞蹈基础，可以加入轻舞玉女广场舞会员吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div>当然可以。会员课程专门设有零基础入门班，从站姿、基本步与节奏感开始教学，教练会按进度调整强度。多数会员加入时都没有系统学过舞蹈，跟着课程循序练习即可。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员课程需要自备舞鞋和舞服吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div>建议穿着轻便运动服与软底舞鞋或运动鞋，避免穿硬底鞋入场。扇舞等特色课程所需的道具由社群统一提供，会员也可在舞服团购活动中按需选购。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">工作忙、时间不固定，会员权益会浪费吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div>常规课在工作日晚间与周末均有安排，会员可按周灵活选择。若连续出差或身体不适，可在会员中心申请短期冻结，具体规则以会员协议为准。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员活动是否只在固定广场举行？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div>不是。轻舞玉女广场舞会员采用室内外结合的方式，日常以合作广场与排练厅为主，遇雨雪或高温天气会转入室内场地，具体安排提前在会员群通知。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何从体验会员升级为标准会员？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div>可在会员中心提交升级申请，按剩余期限补差价即可。升级后课程次数与场地预约权益即时生效，原有积分与活动记录保留不变。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>下一支舞，和轻舞玉女广场舞会员一起跳</h2>
+          <p>留下联系方式，会员服务顾问将为你介绍课程安排、场地信息与近期活动，帮助你找到最合适的加入方式。</p>
+        </div>
+        <div>
+          <button class="btn-primary" type="button" data-open-modal="join">预约会员咨询</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="logo" style="color:#fff;margin-bottom:.7rem"><span class="dot" aria-hidden="true"></span>轻舞玉女广场舞会员</a>
+        <p>以舞会友，轻盈同行。轻舞玉女广场舞会员致力于为广场舞爱好者提供有温度的课程、场地与社群服务。</p>
+      </div>
+      <div>
+        <h3>会员服务</h3>
+        <ul>
+          <li><a href="#benefits">会员权益</a></li>
+          <li><a href="#courses">舞蹈课程</a></li>
+          <li><a href="#tiers">会员等级</a></li>
+          <li><a href="#activities">社群活动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#news">舞友资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">品牌首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>服务时间：09:00—21:00</li>
+          <li>会员咨询：400-000-2026</li>
+          <li>活动合作：hello@qingwuyunv.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 轻舞玉女广场舞会员 · 保留所有权利</span>
+      <span>舞出轻盈与自信 · 本站内容为品牌展示用途</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="joinModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+    <button class="close" type="button" data-close-modal aria-label="关闭">×</button>
+    <h3 id="joinTitle">预约成为轻舞玉女广场舞会员</h3>
+    <p>填写以下信息，会员顾问将为你发送课程表与近期活动安排。</p>
+    <form id="joinForm">
+      <input type="text" name="name" placeholder="你的称呼" required>
+      <input type="tel" name="phone" placeholder="联系电话" required>
+      <input type="text" name="area" placeholder="所在片区（选填）">
+      <button class="btn-primary" type="submit">提交预约</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <button class="close" type="button" data-close-modal aria-label="关闭">×</button>
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>如你发现页面信息有误或有改进建议，欢迎告诉我们，感谢你对轻舞玉女广场舞会员的支持。</p>
+    <form id="reportForm">
+      <textarea name="msg" rows="4" placeholder="请描述你遇到的问题" required></textarea>
+      <button class="btn-primary" type="submit">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "轻舞玉女广场舞会员",
+  "url": "https://www.qingwuyunv.example.com/",
+  "description": "轻舞玉女广场舞会员为广场舞爱好者提供分级课程、固定排练场地与社群活动服务。",
+  "foundingDate": "2019",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "400-000-2026",
+    "contactType": "会员咨询",
+    "availableLanguage": "zh-CN"
+  },
+  "sameAs": []
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 课程筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('#courseFilters .filter-btn');
+  var courseItems = document.querySelectorAll('#courseGrid .course');
+  var courseSearch = document.getElementById('courseSearch');
+  var courseEmpty = document.getElementById('courseEmpty');
+  var activeFilter = 'all';
+
+  function applyCourseFilter(){
+    var q = (courseSearch.value || '').trim().toLowerCase();
+    var visible = 0;
+    courseItems.forEach(function(item){
+      var level = item.getAttribute('data-level');
+      var name = (item.getAttribute('data-name') || '').toLowerCase();
+      var matchLevel = (activeFilter === 'all') || (level === activeFilter);
+      var matchSearch = !q || name.indexOf(q) > -1;
+      var show = matchLevel && matchSearch;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    courseEmpty.style.display = visible ? 'none' : 'block';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.getAttribute('data-filter');
+      applyCourseFilter();
+    });
+  });
+  courseSearch.addEventListener('input', applyCourseFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (base + 1) : base;
+      if(liked) toast('已点赞，感谢你的支持');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，可在会员中心查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，快分享给舞友吧'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+    function fallbackCopy(text){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch(e){}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    toast('点击浏览器右上角分享按钮，或复制链接发给舞友');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        panel.style.maxHeight = '0px';
+        q.setAttribute('aria-expanded','false');
+      } else {
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+      q.querySelector('.sign').textContent = '＋';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 弹窗 */
+  var joinModal = document.getElementById('joinModal');
+  var reportModal = document.getElementById('reportModal');
+  function openModal(m){
+    m.classList.add('show');
+    m.setAttribute('aria-hidden','false');
+    var first = m.querySelector('input, textarea');
+    if(first) setTimeout(function(){ first.focus(); }, 60);
+  }
+  function closeModal(m){
+    m.classList.remove('show');
+    m.setAttribute('aria-hidden','true');
+  }
+  document.querySelectorAll('[data-open-modal="join"]').forEach(function(b){
+    b.addEventListener('click', function(){ openModal(joinModal); });
+  });
+  document.getElementById('joinBtn').addEventListener('click', function(){ openModal(joinModal); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal(reportModal); });
+  document.querySelectorAll('[data-close-modal]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.closest('.modal-mask')); });
+  });
+  [joinModal, reportModal].forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      [joinModal, reportModal].forEach(function(m){
+        if(m.classList.contains('show')) closeModal(m);
+      });
+    }
+  });
+
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(joinModal);
+    this.reset();
+    toast('预约已提交，会员顾问将尽快与你联系');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal(reportModal);
+    this.reset();
+    toast('反馈已收到，感谢你的建议');
+  });
+})();
+</script>
+</body>
+</html>
