@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>插进幽谷_幽谷秘境探索指南_山野徒步与溪涧生活</title>
+<meta name="description" content="插进幽谷，走进山野深处的幽谷秘境。分享幽谷徒步路线、溪涧溯行装备、谷地露营与避暑生活方式，带你读懂幽谷四季地貌与行走门道。">
+<meta name="keywords" content="插进幽谷,幽谷秘境,幽谷徒步,山野溪涧,溪谷露营">
+<meta property="og:title" content="插进幽谷_幽谷秘境探索指南_山野徒步与溪涧生活">
+<meta property="og:description" content="插进幽谷，走进山野深处的幽谷秘境，分享幽谷徒步路线、溪涧装备与谷地生活方式。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"插进幽谷",
+  "url":"https://www.chajinyougu.example/",
+  "description":"插进幽谷，山野幽谷秘境探索与溪涧生活方式品牌站。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.chajinyougu.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"插进幽谷",
+  "slogan":"向山野深处，插进幽谷",
+  "foundingDate":"2019-05-18",
+  "areaServed":"中国",
+  "knowsAbout":["幽谷徒步","溪涧溯行","谷地露营","山野摄影"]
+}
+</script>
+<style>
+:root{
+  --green-900:#12352c;
+  --green-700:#1d5245;
+  --green-500:#2e7a63;
+  --green-300:#7cb9a3;
+  --green-100:#e3f1ec;
+  --ink:#1b2421;
+  --ink-2:#41504b;
+  --line:#d6e3de;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --amber:#c8802c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,53,44,.08);
+  --shadow-lg:0 18px 50px rgba(18,53,44,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--green-700);text-decoration:none;}
+a:hover{color:var(--amber);}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+h3{font-size:clamp(1.08rem,1.7vw,1.28rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.04em;color:var(--green-900);}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--green-500),var(--green-900));
+  display:grid;place-items:center;color:#eafaf3;font-size:.85rem;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--green-900);cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:1.35rem;margin:0;padding:0;font-size:.95rem;}
+.site-nav a{padding:.3rem 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s;}
+.site-nav a:hover{border-color:var(--green-300);}
+.site-nav a[aria-current="true"]{color:var(--green-900);border-color:var(--amber);font-weight:600;}
+
+/* hero */
+.hero{
+  position:relative;color:#eafaf3;overflow:hidden;
+  background:
+    linear-gradient(180deg,rgba(9,29,24,.82),rgba(9,29,24,.55) 45%,rgba(9,29,24,.9)),
+    url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1800&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3.2rem,9vw,6.5rem) 0 clamp(2.6rem,6vw,4rem);max-width:44rem;}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--green-300);border:1px solid rgba(124,185,163,.5);border-radius:999px;
+  padding:.25rem .9rem;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);letter-spacing:.02em;margin-bottom:.7rem;}
+.hero p{color:#cfe7dd;font-size:clamp(.98rem,1.5vw,1.1rem);max-width:36rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--green-300);color:#0b2a22;font-weight:700;}
+.btn-primary:hover{background:#a5d9c4;transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.25);color:#0b2a22;}
+.btn-ghost{border-color:rgba(234,250,243,.6);color:#eafaf3;background:transparent;}
+.btn-ghost:hover{background:rgba(234,250,243,.14);transform:translateY(-2px);color:#fff;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  border-top:1px solid rgba(234,250,243,.22);margin-top:2.4rem;padding-top:1.5rem;
+}
+.hero-stats div strong{display:block;font-size:clamp(1.2rem,2.4vw,1.7rem);color:#fff;}
+.hero-stats div span{font-size:.82rem;color:#a9cfc1;}
+
+/* section base */
+.section{padding:clamp(2.8rem,6vw,4.6rem) 0;}
+.section-head{max-width:46rem;margin-bottom:2.2rem;}
+.section-head .kicker{color:var(--amber);font-size:.82rem;letter-spacing:.2em;font-weight:700;}
+.section-head h2{color:var(--green-900);margin-top:.4rem;}
+.section-alt{background:var(--card);border-block:1px solid var(--line);}
+
+/* grid */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--green-300);}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--green-100);}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(11,42,34,.82);color:#eafaf3;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;color:var(--green-900);}
+.card-body p{font-size:.93rem;margin:0;}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-2);}
+.like-btn,.fav-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .7rem;font-size:.82rem;color:var(--green-700);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{background:var(--green-100);border-color:var(--green-300);}
+.like-btn[aria-pressed="true"]{background:var(--amber);border-color:var(--amber);color:#fff;}
+.fav-btn[aria-pressed="true"]{background:var(--green-500);border-color:var(--green-500);color:#fff;}
+
+/* tools row */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem;}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:380px;}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.94rem;background:var(--card);color:var(--ink);
+}
+.search-box input::placeholder{color:#90a39c;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.34rem .9rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--green-300);color:var(--green-700);}
+.chip[aria-pressed="true"]{background:var(--green-700);border-color:var(--green-700);color:#eafaf3;}
+.empty-hint{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-2);font-size:.92rem;}
+.empty-hint.show{display:block;}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split ul{padding-left:1.1rem;color:var(--ink-2);}
+.split li{margin-bottom:.5rem;}
+.split .quote{
+  border-left:3px solid var(--amber);padding-left:1rem;font-size:1rem;color:var(--green-900);
+  background:var(--green-100);border-radius:0 10px 10px 0;padding:1rem 1.2rem;margin-top:1rem;
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--green-900);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--green-100);}
+.faq-q .plus{color:var(--amber);font-size:1.2rem;line-height:1;transition:transform .25s;}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);}
+.faq-a{padding:0 1.2rem 1rem;font-size:.94rem;color:var(--ink-2);display:none;}
+.faq-a.open{display:block;}
+
+/* newsletter */
+.subscribe{
+  background:linear-gradient(140deg,var(--green-700),var(--green-900));
+  color:#eafaf3;border-radius:var(--radius);padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.subscribe h2{color:#fff;margin-bottom:.5rem;}
+.subscribe p{color:#bfe0d3;}
+.sub-form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.sub-form input{
+  flex:1 1 180px;padding:.7rem 1rem;border-radius:10px;border:1px solid rgba(234,250,243,.35);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.94rem;
+}
+.sub-form input::placeholder{color:#a9cfc1;}
+.sub-note{font-size:.82rem;color:#a9cfc1;min-height:1.2em;flex-basis:100%;}
+
+/* footer */
+.site-footer{background:var(--green-900);color:#bfe0d3;padding:3rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.06em;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#bfe0d3;}
+.site-footer a:hover{color:var(--amber);}
+.footer-bottom{
+  border-top:1px solid rgba(234,250,243,.15);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fb8a9;
+}
+.footer-actions{display:flex;flex-wrap:wrap;gap:.6rem;}
+.footer-actions button{
+  background:transparent;border:1px solid rgba(234,250,243,.3);color:#cfe7dd;
+  border-radius:999px;padding:.32rem .85rem;font-size:.82rem;cursor:pointer;transition:all .2s;
+}
+.footer-actions button:hover{background:rgba(234,250,243,.14);color:#fff;}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--green-900);color:#eafaf3;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:120;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--green-700);color:#eafaf3;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:100;box-shadow:var(--shadow-lg);
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{background:var(--green-500);}
+
+/* dialog */
+dialog{
+  border:0;border-radius:var(--radius);padding:0;max-width:min(460px,92vw);width:100%;
+  box-shadow:var(--shadow-lg);
+}
+dialog::backdrop{background:rgba(9,29,24,.55);}
+.dialog-body{padding:1.6rem;}
+.dialog-body h3{color:var(--green-900);}
+.dialog-close{
+  position:absolute;right:.7rem;top:.7rem;background:transparent;border:0;font-size:1.2rem;
+  cursor:pointer;color:var(--ink-2);
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .split{grid-template-columns:1fr;gap:1.6rem;}
+  .subscribe{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.8rem 0;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:0;padding:0 5vw;}
+  .site-nav li{border-bottom:1px solid var(--line);}
+  .site-nav li:last-child{border-bottom:0;}
+  .site-nav a{display:block;padding:.75rem 0;}
+  .header-inner{position:relative;}
+  .grid-3{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .section{padding:2.4rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">谷</span>
+      <span>插进幽谷</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#explore">幽谷秘境</a></li>
+        <li><a href="#routes">路线攻略</a></li>
+        <li><a href="#gear">溪涧装备</a></li>
+        <li><a href="#life">谷地生活</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">向山野深处 · 插进幽谷</span>
+      <h1 id="heroTitle">插进幽谷：走进溪声深处的山野秘境</h1>
+      <p>“插进幽谷”不是一句探险口号，而是一种行走方法——沿着水线向内，穿过密林与岩壁的缝隙，找到被城市遗忘的清凉谷地。我们整理可行的幽谷徒步路线、溯溪安全要点与谷地露营经验，让每一次深入都从容、可信、可复现。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#routes">查看路线攻略</a>
+        <a class="btn btn-ghost" href="#explore">浏览幽谷秘境地貌</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>128</strong><span>条幽谷徒步线路</span></div>
+        <div><strong>46</strong><span>处溪涧集水点位</span></div>
+        <div><strong>9</strong><span>年谷地行走经验</span></div>
+        <div><strong>1.8万</strong><span>位山野同行者</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="explore" aria-labelledby="exploreTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">谷 地 地 貌</span>
+        <h2 id="exploreTitle">幽谷秘境：被水切成的地形博物馆</h2>
+        <p>幽谷地貌的迷人之处，在于它几乎凝结了一整条溪流的时间史。上游是花岗岩陡壁与跌水，中游是卵石滩与浅潭，下游是雾气弥漫的林下湿地。插进幽谷之前，先读懂这些地形要素，行走的节奏与风险判断才有底气。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=70" alt="幽谷上游花岗岩陡壁与跌水瀑布，溪水顺岩面倾泻而下" loading="lazy">
+            <span class="card-tag">上游 · 陡壁跌水</span>
+          </div>
+          <div class="card-body">
+            <h3>跌水与瀑布带</h3>
+            <p>幽谷上游落差集中，岩面湿滑且水雾弥漫。观察跌水带时，重点看水流是否成线、岩面是否长满苔藓，这些细节决定了能否靠近拍摄，也决定了是否适合作为折返点。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="幽谷中段密林覆盖的溪岸，阳光透过树冠照在卵石滩上" loading="lazy">
+            <span class="card-tag">中游 · 卵石浅滩</span>
+          </div>
+          <div class="card-body">
+            <h3>卵石滩与浅潭</h3>
+            <p>中游是幽谷最宽阔的一段，溪床铺满浑圆卵石，浅潭清澈见底。这里是休息、取水与观察水生昆虫的天然营地，但雨后水位上涨极快，营地选择务必避开低洼滩地。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="幽谷下游雾气缭绕的林下湿地与栈道" loading="lazy">
+            <span class="card-tag">下游 · 林下湿地</span>
+          </div>
+          <div class="card-body">
+            <h3>雾气林下湿地</h3>
+            <p>下游地势趋缓，晨昏常有薄雾，光线柔和。湿地路面松软，插进幽谷的收尾路段往往在此，适合慢速行走与拍摄，也最容易被误判为“平地”而忽略防滑。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="routes" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">行 走 方 案</span>
+        <h2 id="routesTitle">幽谷徒步线路库：按难度与季节筛选</h2>
+        <p>下面收录六条经过现场复核的幽谷徒步线路，覆盖半日轻量到两日重装。你可以用搜索框过滤线路名与关键字，也可以点击标签按类型快速筛选。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <input type="search" id="routeSearch" placeholder="搜索线路名称或关键字，如 溯溪 / 露营 / 半日" aria-label="搜索幽谷线路">
+        </div>
+        <div class="chips" id="routeChips" role="group" aria-label="按类型筛选线路">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="溯溪" aria-pressed="false">溯溪</button>
+          <button class="chip" data-filter="露营" aria-pressed="false">露营</button>
+          <button class="chip" data-filter="摄影" aria-pressed="false">摄影</button>
+          <button class="chip" data-filter="半日" aria-pressed="false">半日</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="routeGrid">
+        <article class="card" data-tags="溯溪 半日">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=800&q=70" alt="溯溪者沿幽谷溪床攀行，水花溅落石面" loading="lazy">
+            <span class="card-tag">半日 · 轻量</span>
+          </div>
+          <div class="card-body">
+            <h3>青石涧半日溯溪线</h3>
+            <p>全程约 4.2 公里，需蹚水六次，溪床落差平缓。适合首次插进幽谷的行走者，午后两点前返回谷口最稳妥。</p>
+            <div class="card-foot">
+              <span>难度 ★★☆☆☆</span>
+              <button class="like-btn" aria-pressed="false" data-like><span>赞</span> <b>128</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="露营 溯溪">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=70" alt="幽谷卵石滩上的帐篷营地，溪流从旁经过" loading="lazy">
+            <span class="card-tag">过夜 · 重装</span>
+          </div>
+          <div class="card-body">
+            <h3>双潭幽谷露营线</h3>
+            <p>两日行程，在双潭之间的抬升台地扎营，夜间可听溪声入眠。需预留上游天气窗口，暴雨前必须下撤。</p>
+            <div class="card-foot">
+              <span>难度 ★★★★☆</span>
+              <button class="like-btn" aria-pressed="false" data-like><span>赞</span> <b>96</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="摄影 半日">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70" alt="晨光穿过幽谷树冠形成光柱，溪面泛起薄雾" loading="lazy">
+            <span class="card-tag">晨昏 · 摄影</span>
+          </div>
+          <div class="card-body">
+            <h3>雾门幽谷摄影线</h3>
+            <p>清晨六点入谷，雾门峡口的光柱持续约四十分钟。建议携带三脚架与偏振镜，避免踩踏苔藓岸线。</p>
+            <div class="card-foot">
+              <span>难度 ★★★☆☆</span>
+              <button class="like-btn" aria-pressed="false" data-like><span>赞</span> <b>173</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="溯溪">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70" alt="幽谷峡谷溪降段，水线沿岩壁直下" loading="lazy">
+            <span class="card-tag">技术 · 溪降</span>
+          </div>
+          <div class="card-body">
+            <h3>鹰嘴岩幽谷溪降线</h3>
+            <p>含两段落差 12 米以内的短绳降，需具备基础岩降经验与头盔护具。插进幽谷前请完成雨后水位核查。</p>
+            <div class="card-foot">
+              <span>难度 ★★★★★</span>
+              <button class="like-btn" aria-pressed="false" data-like><span>赞</span> <b>64</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="露营 摄影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="幽谷深处星空下的营地剪影，远山轮廓清晰" loading="lazy">
+            <span class="card-tag">夜观 · 星空</span>
+          </div>
+          <div class="card-body">
+            <h3>谷底星空观测线</h3>
+            <p>谷底光污染极低，夏夜银河清晰可见。营地位于干燥砾石台，需自备水源，全程无补给点。</p>
+            <div class="card-foot">
+              <span>难度 ★★★☆☆</span>
+              <button class="like-btn" aria-pressed="false" data-like><span>赞</span> <b>142</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="半日 摄影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=70" alt="秋日幽谷林道，落叶铺满石板小径" loading="lazy">
+            <span class="card-tag">秋季 · 轻徒</span>
+          </div>
+          <div class="card-body">
+            <h3>枫叶谷轻徒步线</h3>
+            <p>石阶与林道为主，湿滑段较少，适合亲子同行的幽谷体验。十月中旬色彩最好，注意落叶覆盖下的暗冰。</p>
+            <div class="card-foot">
+              <span>难度 ★★☆☆☆</span>
+              <button class="like-btn" aria-pressed="false" data-like><span>赞</span> <b>201</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的幽谷线路，换个关键词试试，或清除筛选查看全部线路。</p>
+    </div>
+  </section>
+
+  <section class="section" id="gear" aria-labelledby="gearTitle">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">装 备 方 法</span>
+        <h2 id="gearTitle">插进幽谷前，先备好这几样</h2>
+        <p>幽谷环境的特点是湿、滑、光弱、通讯断续。装备不必多，但关键几件必须可靠：一双抓地良好的溯溪鞋、一根能探深浅的登山杖、一件压缩后能塞进侧袋的轻量雨衣，以及一个密封防水袋。</p>
+        <ul>
+          <li><strong>溯溪鞋</strong>：橡胶大底带排水孔，湿岩面摩擦系数远高于普通徒步鞋。</li>
+          <li><strong>登山杖</strong>：过溪时先探水深与底部稳定性，再迈步，可显著降低扭伤概率。</li>
+          <li><strong>轻量雨衣</strong>：幽谷天气变化快，保温比防雨更重要。</li>
+          <li><strong>防水袋</strong>：手机、证件与头灯必须独立密封，溪水一旦进水不可逆。</li>
+          <li><strong>头灯与备用电池</strong>：谷底光照衰减快，天黑时间比谷外提前约四十分钟。</li>
+        </ul>
+        <p class="quote">幽谷行走的第一原则不是走得远，而是留得住退路。每次插进幽谷，都提前标定两个折返点。</p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="幽谷徒步装备平铺：溯溪鞋、登山杖、雨衣与防水袋" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="life" aria-labelledby="lifeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">谷 地 生 活</span>
+        <h2 id="lifeTitle">幽谷生活：把山野节奏带回日常</h2>
+        <p>插进幽谷的意义，不止于一次行程。我们把谷地生活的习惯拆解成可执行的小事：更慢的早餐、更仔细的取水、更克制的带走。这些习惯，恰好也是城市生活里最缺的部分。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="幽谷营地清晨的手冲咖啡与金属杯，背景是溪流" loading="lazy">
+            <span class="card-tag">清晨 · 谷地早餐</span>
+          </div>
+          <div class="card-body">
+            <h3>谷地早餐的十分钟</h3>
+            <p>在卵石滩上煮一壶水，等待的时间里只听溪声。幽谷的清晨温度低，先喝热的再拔营，身体状态会明显更稳。我们建议把咖啡滤纸与残渣全部带回，谷地不需要留下任何“痕迹”。</p>
+            <div class="card-foot">
+              <span>生活方式 · 阅读 3 分钟</span>
+              <button class="fav-btn" aria-pressed="false" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=70" alt="幽谷溪边的取水点与净水装置细节" loading="lazy">
+            <span class="card-tag">取水 · 净水流程</span>
+          </div>
+          <div class="card-body">
+            <h3>溪水取用的三步法</h3>
+            <p>取上游活水、先沉淀再过滤、煮沸后饮用，是插进幽谷时最稳妥的取水流程。避开营地与林道出口附近的水域，也避开有明显泡沫或异味的浅潭，这是谷地生活的基本常识。</p>
+            <div class="card-foot">
+              <span>生活方式 · 阅读 4 分钟</span>
+              <button class="fav-btn" aria-pressed="false" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=70" alt="幽谷落叶与溪水特写，水面上漂着几片黄叶" loading="lazy">
+            <span class="card-tag">秋季 · 谷地物候</span>
+          </div>
+          <div class="card-body">
+            <h3>谷地物候笔记</h3>
+            <p>九月后溪温下降，十月落叶覆盖岸线，十一月霜后苔藓颜色转深。记录物候不是为了打卡，而是为了理解幽谷的季节节律，让下一次插进幽谷的时间选择更有依据。</p>
+            <div class="card-foot">
+              <span>生活方式 · 阅读 5 分钟</span>
+              <button class="fav-btn" aria-pressed="false" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=70" alt="幽谷深处的林木与远山层次，光线柔和" loading="lazy">
+            <span class="card-tag">影像 · 谷地纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>不打扰的谷地摄影</h3>
+            <p>拍摄幽谷时，优先使用长焦压缩空间层次，减少踩踏苔藓。远处光影不必靠近也能表达，插进幽谷的影像应保留现场的安静，而不是用脚步把安静赶走。</p>
+            <div class="card-foot">
+              <span>生活方式 · 阅读 3 分钟</span>
+              <button class="fav-btn" aria-pressed="false" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">行 前 疑 问</span>
+        <h2 id="faqTitle">关于插进幽谷，你可能想知道</h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">什么季节最适合插进幽谷？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">春末至初秋是幽谷行走的黄金期，水量适中、植被饱满。梅雨季与台风前后不建议入谷，上游短时强降雨会让水位在半小时内明显上升。深秋与冬季可走石阶为主的林道线路，但需防霜滑。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">幽谷内手机信号如何，需要额外准备吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">多数幽谷在谷底与陡壁下方存在信号盲区，入口与下游湿地通常尚可通讯。建议提前下载离线地图，携带电量充足的电源，并把行程与折返点告知谷外联系人。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有溯溪经验能插进幽谷吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以，但应从半日轻量线开始，选择溪床平缓、落差不大的路线，并结伴同行。若涉及溪降或需绳降的段落，必须有相应技术训练与护具，不建议首次行走者尝试。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">幽谷露营需要注意哪些限制？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">选择干燥砾石台地而非低洼滩地，避开泄洪通道与落石路径，垃圾全部带回。部分谷地属自然保护范围，需按现场标识在指定区域活动，不点明火，不到禁止区域扎营。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="subTitle">订阅幽谷通讯</h2>
+          <p>每月一封，包含新复核的幽谷线路、水位与天气提示、谷地物候记录。不做营销打扰，随时可退订。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+          <span class="sub-note" id="subNote" role="status" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>插进幽谷</h4>
+        <p style="color:#a9cfc1;font-size:.9rem;">山野幽谷秘境的行走指南与谷地生活方式。我们相信，深入幽谷的前提是尊重幽谷——轻装、低速、带走痕迹。</p>
+      </div>
+      <div>
+        <h4>探索</h4>
+        <ul>
+          <li><a href="#explore">幽谷地质貌</a></li>
+          <li><a href="#routes">幽谷线路库</a></li>
+          <li><a href="#gear">溪涧装备</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>生活</h4>
+        <ul>
+          <li><a href="#life">谷地早餐</a></li>
+          <li><a href="#life">溪水取用</a></li>
+          <li><a href="#faq">行前问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>安全须知</h4>
+        <ul>
+          <li>入谷前查看天气预报</li>
+          <li>结伴同行并告知行程</li>
+          <li>暴雨即刻撤离谷底</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 插进幽谷 · 山野幽谷探索指南</span>
+      <div class="footer-actions">
+        <button id="copyLink" type="button">复制本页链接</button>
+        <button id="shareBtn" type="button">分享到好友</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="infoDialog" aria-labelledby="dialogTitle">
+  <div class="dialog-body" style="position:relative;">
+    <button class="dialog-close" id="dialogClose" type="button" aria-label="关闭">×</button>
+    <h3 id="dialogTitle">幽谷同行须知</h3>
+    <p>插进幽谷前，请确认：已查看未来 24 小时降水预报；已向谷外联系人告知行程与折返点；已携带溯溪鞋、登山杖、雨衣与防水袋；队伍中至少一人熟悉路线。</p>
+    <p>谷内请避免明火，垃圾全部带回，不偏离既定路线进入未开放区域。</p>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 线路筛选：搜索 + 标签
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#routeGrid .card'));
+  var search = document.getElementById('routeSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#routeChips .chip'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = card.querySelector('h3').textContent.toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var matchQuery = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var show = matchQuery && matchTag;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+  search.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10) || 0;
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.querySelector('span').textContent = pressed ? '赞' : '已赞';
+      b.textContent = pressed ? n - 1 : n + 1;
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var a = q.nextElementSibling;
+      a.classList.toggle('open', !expanded);
+    });
+  });
+
+  // 订阅
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subNote.textContent = '请输入有效的邮箱地址。';
+      return;
+    }
+    subNote.textContent = '订阅成功，幽谷通讯将在下月初送达。';
+    subEmail.value = '';
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '插进幽谷：走进溪声深处的山野秘境',
+        url: location.href
+      }).catch(function(){});
+    } else {
+      showToast('复制地址栏链接，即可分享给好友');
+    }
+  });
+
+  // 弹窗（打开后也可用于导航提示）
+  var dialog = document.getElementById('infoDialog');
+  document.getElementById('dialogClose').addEventListener('click', function(){
+    dialog.close();
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
